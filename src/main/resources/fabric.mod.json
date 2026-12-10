@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "kinetibots",
+	"version": "${version}",
+	"name": "KinetiBots",
+	"description": "Player bots that roam the world and fight mobs and players. Server-side: vanilla clients can join.",
+	"authors": ["KinetiPractice"],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.kinetibots.KinetiBots"]
+	},
+	"mixins": ["kinetibots.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
